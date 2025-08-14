@@ -1,0 +1,5 @@
+.env
+chroma_env/
+chroma_data/
+chroma_mmr_demo/
+chroma_store/
